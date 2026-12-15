@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them using the metadata below (and the associated manuscript once published)."
+type: dataset
+title: "Data and code for: Volatile organic compound profiles of hybrid toadflax (Linaria spp.) and olfactory host preference in two specialist biocontrol weevils (Mecinus janthinus and M. janthiniformis)"
+abstract: >-
+  GC-MS headspace volatile profiles, EAD-FID electrophysiology records and
+  Y-tube olfactometer results for six toadflax germplasm types (yellow
+  toadflax, Dalmatian toadflax, two synthetic F1 hybrids and two wild hybrid
+  populations), with the R code, fitted models and figures used to analyse
+  them for the associated manuscript.
+authors:
+  - family-names: Strand
+    given-names: "J. R."
+  - family-names: Sing
+    given-names: "Sharlene E."
+  - family-names: Friesenhahn
+    given-names: "E. J."
+  - family-names: Hofland
+    given-names: "M. J."
+  - family-names: Weaver
+    given-names: "D. K."
+repository-code: "https://github.com/jstrand894/toadflax_hybrids_2026"
+url: "https://github.com/jstrand894/toadflax_hybrids_2026"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Linaria
+  - toadflax
+  - hybridization
+  - biological control
+  - Mecinus
+  - plant volatiles
+  - electroantennography
+  - olfactometry
+version: 1.0.1
+date-released: "2026-12-15"

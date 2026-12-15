@@ -92,3 +92,9 @@ toadflax_hybrids_2026/
 ## Dependencies
 
 All analyses are run in **R**. Key packages used include `tidyverse`, `vegan` (ordination), `readxl`/`writexl` (data I/O), and `ggplot2` (visualization).
+
+---
+
+## License and citation
+
+Code is released under the MIT License (`LICENSE`); data, figures and other non-code content under CC BY 4.0 (`LICENSE-DATA.md`). To cite this archive, see `CITATION.cff` (GitHub's "Cite this repository" button) or the Zenodo DOI for the release.
